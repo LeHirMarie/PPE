@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missions</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background: #faf9f8;
+        }
+
+        nav {
+            background: black;
+            padding: 20px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.3rem;
+            display: block;
+        }
+
+        nav a:hover {
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            padding: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-top: 40px;
+            padding-left: 0px;
+        }
+
+
+        .contenu {
+            padding: 20px 80px;
+        }
+
+        .intro {
+            background: white;
+            padding: 30px;
+            line-height: 1.6;
+            margin: 30px 0;
+            font-size: 1rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .missions-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin: 30px 0;
+        }
+
+        .mission-block {
+            background: white;
+            padding: 20px;
+        }
+
+        .mission-block h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: black;
+        }
+
+        .mission-block p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .polyvalence {
+            background: white;
+            padding: 30px;
+            margin: 30px 0;
+            border: 1px solid black;
+        }
+
+        .sources {
+            padding: 20px 80px;
+            margin-top: 40px;
+            border-top: 1px solid black;
+            padding-top: 40px;
+        }
+
+        .polyvalence h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .polyvalence p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        .sources h2 {
+            padding-left: 20px;
+        }
+
+        .sources li {
+            margin: 10px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .sources li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+   <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="Accueil.html">Accueil</a>
+                </li>
+                <li>
+                    <a href="Définition.html">Définition</a>
+                </li>
+                <li>
+                    <a href="Compétences.html">Compétences</a>
+                </li>
+                <li>
+                    <a href="Missions.html">Missions</a>
+                </li>
+                <li>
+                    <a href="Parcours.html">Parcours</a>
+                </li>
+                <li>
+                    <a href="Moncursus.html">Mon cursus</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contenu">
+        <h1>
+            Les missions du Webmaster
+        </h1>
+
+        <div class="intro">
+            <p>
+                Les fiches métier officielles (France Compétences RNCP27343, Orientation pour tous) décrivent le
+                webmaster comme responsable de la conception, de la réalisation, de la mise en ligne et du suivi
+                quotidien d'un ou plusieurs sites web, parfois avec un rôle de chef de projet.
+            </p>
+        </div>
+
+        <h2>
+            Activités principales
+        </h2>
+
+        <div class="missions-grid">
+            <div class="mission-block">
+                <h3>
+                    Conception de sites
+                </h3>
+                <p>
+                    Analyse des besoins, wireframes, rédaction de cahier des charges, choix
+                    techniques, adaptation...
+            </div>
+
+            <div class="mission-block">
+                <h3>
+                    Gestion et maintenance
+                </h3>
+                <p>
+                    Mises à jour du CMS et des plugins, corrections des bugs, gestion de l'hébergement, sauvegardes,
+                    sécurité (SSL, droits d'accès).
+                </p>
+            </div>
+
+            <div class="mission-block">
+                <h3>
+                    Gestion éditoriale
+                </h3>
+                <p>
+                    Intégration et mise à jour de contenus (textes, images, vidéos), parfois le suivi
+                    d'une ligne éditoriale et l'animation des actualités.
+                </p>
+            </div>
+
+            <div class="mission-block">
+                <h3>
+                    Référencement
+                </h3>
+                <p>
+                    Optimisation SEO, maillage interne, amélioration de la vitesse de
+                    chargement et amélioration de l'ergonomie.
+                </p>
+            </div>
+
+            <div class="mission-block">
+                <h3>
+                    Suivi des statistiques
+                </h3>
+                <p>
+                    Analyse du trafic, interprétation des indicateurs, recommandations
+                    d'amélioration.
+                </p>
+            </div>
+
+            <div class="mission-block">
+                <h3>
+                    Gestion de projet
+                </h3>
+                <p>
+                    Planification, budgétisation, coordination de développeurs, webdesigners, agences, animation de
+                    réunions d'avancement.
+                </p>
+            </div>
+        </div>
+
+        <div class="polyvalence">
+            <h3>
+                Les Webmaster sont souvent polyvalents en petites structures
+            </h3>
+            <p>
+                Dans les petites structures, nous pouvons remarquer une forte polyvalence du métier : le Webmaster est
+                chargé de l'
+                animation des réseaux sociaux, de la participation aux campagnes publicitaires, voire prise en
+                charge de la stratégie digitale globale.
+            </p>
+        </div>
+    </div>
+
+    <div class="sources">
+        <h2>
+            Sources
+        </h2>
+        <ul>
+            <li>
+                France Compétences
+            </li>
+            <li>
+                Orientation pour tous
+            </li>
+            <li>
+                Indeed
+            </li>
+            <li>
+                Hellowork
+            </li>
+            <li>
+                L'étudiant
+            </li>
+            <li>
+                Youtube
+            </li>
+        </ul>
+    </div>
+
+    <footer>
+        <h3>Marie Le Hir
+        </h3>
+        <p>
+            Master 1 Web éditorial et stratégie UX<br>
+            Information et Communication<br>
+            2025-2026
+        </p>
+    </footer>
+
+</body>
+
+</html>
